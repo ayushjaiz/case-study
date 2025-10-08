@@ -4,6 +4,8 @@ from routes.history_routes import history_bp
 from routes.summary_routes import summary_bp
 from datetime import datetime
 
+import utils.transport
+import utils.session
 def create_app():
     app = Flask(__name__)
     
